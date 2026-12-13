@@ -53,6 +53,9 @@ Here are some ideas to get you started:
 
 | Date | Course | Institution | Time | Certificate |
 | ----------- | ----------- | ----------- | -----------| ----------- |
+| 2026-12 | Forward | McKinsey | 4 m | [link](https://drive.google.com/file/d/1z1ieh1BH_YM6KSIDwlplwX-eTj2TiJEG/view?usp=sharing) |
+| 2026-12 | Agentic AI Certified Foundations Associate | Oracle | 12 h | [link](https://drive.google.com/file/d/1nwy9lczmaKwoijp11IBZ7QhUL7gJYe_g/view?usp=sharing) |
+| 2026-11 | Oracle Cloud Infraestructure Certified AI Foundations Associate | Oracle | 9 h | [link](https://drive.google.com/file/d/1R8QKJJRO4_lo7IKOAzI4qjk79E9O6vy-/view?usp=sharing) |
 | 2026-11 | Super Intelligence Bootcamp | Talent Academy  | 5 | [link](https://drive.google.com/file/d/1dohKjrteckeS1aceR7M_jIxZ2H-1t2n3) |
 | 2026-10 | Spatial Data Science: The New Frontier in Analytics | [Esri Academy](https://www.esri.com/en-us/training) | 6 weeks | [link](https://drive.google.com/file/d/1qCKza0Wly40-Ti05ftrs0wQDJER1_cPy) |
 | 2026-09 | Fundamentos de AWS: Cloud, Serverless y Operación | [commit](https://www.commitacademy.io/app/verify-certificate/cert_YHKa7mIp1T) | ~10 h |[link](https://drive.google.com/file/d/1ueXtabseMtC39AKH1kP879JFRsZtvHbg)|
