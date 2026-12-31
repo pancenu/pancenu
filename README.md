@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 | --- |  --- | --- | --- |
 | 2025-11-29 | IBM AI Engineering |[IBM](https://www.coursera.org/partners/ibm-skills-network) | [link](https://coursera.org/share/fa1067131286734eb6c88694ea6ca117) |
 | 2024-12-11 | Generative AI for Data Scientist | [IBM](https://www.coursera.org/partners/ibm-skills-network) | [link](https://coursera.org/share/2edf80b212c68ad6093d74d3e5a169c6) |
-| 2024-12-11 | Generative AI for Data Scientist | [IBM](https://www.coursera.org/partners/ibm-skills-network) | [link](https://coursera.org/share/995fe5819b46d2951597f7cead475fcc) |
+| 2024-12-11 | Generative AI for Data Analysts | [IBM](https://www.coursera.org/partners/ibm-skills-network) | [link](https://coursera.org/share/995fe5819b46d2951597f7cead475fcc) |
 | 2024-11-25 | Machine Learning | [DeepLearning.AI](https://www.coursera.org/partners/deeplearning-ai)-[Stanford University](https://www.coursera.org/partners/stanford) | [link](https://coursera.org/share/53456bf31db4920a1e105bf422f14153) | 
 | 2024-11-07 | IBM Data Science Professional Certificate | [IBM](https://www.coursera.org/partners/ibm-skills-network) | [link](https://coursera.org/share/329cfd96d6cf149ec9529202a5b2476b) |
 | 2024-08-09 | IBM Data Analyst Professional Certificate | [IBM](https://www.coursera.org/partners/ibm-skills-network) | [link](https://coursera.org/share/a693b10c7b78bca70b9ea6888dc6769e) |
