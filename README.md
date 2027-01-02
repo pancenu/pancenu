@@ -53,7 +53,7 @@ Here are some ideas to get you started:
 
 | Date | Course | Institution | Time | Certificate |
 | ----------- | ----------- | ----------- | -----------| ----------- |
-| 2026-12 | Diplomado Pedagogía para la Diversidad: Inclusión y Gestión Educativa | [Misión Mérito](https://misionmerito.com/) | 120 h | [link]() |
+| 2026-12 | Diplomado Pedagogía para la Diversidad: Inclusión y Gestión Educativa | [Misión Mérito](https://misionmerito.com/) | 120 h | [link](https://drive.google.com/file/d/1GljTwtY_36R1Nc9UVvI35JkbM6jvRfTJ/view) |
 | 2026-12 | Codex Foundations | Oracle | 3 h | [link](https://mylearn.oracle.com/ou/learning-path/codex-foundations/166599) |
 | 2026-12 | Forward | McKinsey | 4 m | [link](https://drive.google.com/file/d/1z1ieh1BH_YM6KSIDwlplwX-eTj2TiJEG/view?usp=sharing) |
 | 2026-12 | Agentic AI Certified Foundations Associate | Oracle | 12 h | [link](https://drive.google.com/file/d/1nwy9lczmaKwoijp11IBZ7QhUL7gJYe_g/view?usp=sharing) |
